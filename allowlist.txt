@@ -1,4 +1,4 @@
-# Shared Pi-hole allowlist (Catherine & Dad)
+# Shared Pi-hole allowlist
 # One domain per line. Exact matches only: subdomains are NOT included.
 # After editing, run Tools -> Update Gravity on each Pi-hole (or wait for the weekly update).
 
