@@ -1,4 +1,4 @@
-# Shared Pi-hole blocklist (Catherine & Dad)
+# Shared Pi-hole blocklist
 # One domain per line. Exact matches only: subdomains are NOT included.
 # Careful: blocking a core domain (google.com, apple.com, icloud.com) breaks things in BOTH houses.
 # After editing, run Tools -> Update Gravity on each Pi-hole (or wait for the weekly update).
