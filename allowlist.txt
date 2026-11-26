@@ -1,0 +1,35 @@
+# Shared Pi-hole allowlist (Catherine & Dad)
+# One domain per line. Exact matches only: subdomains are NOT included.
+# After editing, run Tools -> Update Gravity on each Pi-hole (or wait for the weekly update).
+
+# Apple HomeKit / iCloud relay / device management
+gateway.icloud.com
+homekit.apple.com
+setup.icloud.com
+time.apple.com
+gdmf.apple.com
+configuration.apple.com
+mesu.apple.com
+
+# Ecobee thermostat
+ecobee.com
+api.ecobee.com
+auth.ecobee.com
+thermostat.ecobee.com
+assets.ecobee.com
+
+# Chess.com
+auth.chess.com
+api.chess.com
+ws.chess.com
+live.chess.com
+assets.chess.com
+chesscomfiles.com
+
+# Crunchyroll
+crunchyroll.com
+www.crunchyroll.com
+api.crunchyroll.com
+static.crunchyroll.com
+img.crunchyroll.com
+crunchyroll-cdn.com
