@@ -19,17 +19,17 @@ thermostat.ecobee.com
 assets.ecobee.com
 
 # Chess.com
-auth.chess.com
-api.chess.com
-ws.chess.com
-live.chess.com
-assets.chess.com
-chesscomfiles.com
+# auth.chess.com
+# api.chess.com
+# ws.chess.com
+# live.chess.com
+# assets.chess.com
+# chesscomfiles.com
 
 # Crunchyroll
-crunchyroll.com
-www.crunchyroll.com
-api.crunchyroll.com
-static.crunchyroll.com
-img.crunchyroll.com
-crunchyroll-cdn.com
+# crunchyroll.com
+# www.crunchyroll.com
+# api.crunchyroll.com
+# static.crunchyroll.com
+# img.crunchyroll.com
+# crunchyroll-cdn.com
